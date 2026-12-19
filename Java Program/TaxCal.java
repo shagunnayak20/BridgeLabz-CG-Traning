@@ -12,7 +12,7 @@
 // Sample Output
 // Base Tax       : Rs 100000.00 Cess (4%)      : Rs 4000.00 Total Tax      : Rs 104000.00 Net Take-Home  : Rs 1296000.00
 import java.util.*;
-public class Q1
+public class TaxCal
 {
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);

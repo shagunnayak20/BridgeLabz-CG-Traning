@@ -15,7 +15,7 @@
 // Sample Output
 // Smaller Hand Angle at 3:30 -> 75.0 degrees
 import java.util.*;
-public class Q4
+public class DegreeCal
 {
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);

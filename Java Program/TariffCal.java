@@ -18,7 +18,7 @@
 // Zone Base Charge  : Rs 1080.00 Heavy Fee (10%)   : Rs 108.00 
 //Hazard Escort Fee : Rs 500.00 Priority Total    : Rs 2110.00
 import java.util.*;
-public class Ma
+public class TariffCal
 {
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);

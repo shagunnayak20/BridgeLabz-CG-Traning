@@ -17,7 +17,7 @@
 // Sample Output
 // Next Date: 29-02-2024
 import java.util.*;
-public class Q3
+public class DateCal
 {
 	public static void main(String[] args) {
 	    Scanner sc=new Scanner(System.in);
