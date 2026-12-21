@@ -62,3 +62,36 @@ Check whether two rectangular zones overlap and calculate the overlapping area.
 
 Input: Zone 1: (0,0) to (5,5) | Zone 2: (3,3) to (8,8)
 Output:Zones Overlap: Yes | Overlap Area: 4 sq.m.
+
+Q9. Smart Thermostat Seasonal Energy Mode Selector
+Description: Selects the AC operating mode based on season and room temperature using conditional statements and the ternary operator.
+
+Input:
+Season: S
+Room Temperature: 26°C
+Output:
+Season: Summer | Temp: 26 C -> Mode: Eco Cool
+
+Q10. Combined Access Rights Checker (View, Edit, Delete)
+Description: Decodes numeric permission flags using paired number-flag checks to determine View, Edit, and Delete access independently.
+
+Input:
+Permission Code: 5
+Output:
+Code 5 -> View: Yes | Edit: No | Delete: Yes
+
+Q11. University Ending Score & Honors Standing Converter
+Description: Calculates percentage and 10-point score from three subject marks and determines academic standing based on subject floors and honors criteria.
+
+Input:
+Marks: 92, 88, 90
+Output:
+Percentage: 90.00% | Score: 9.00/10 | Standing: First Division with Distinction
+
+Q12. Water Supply Meter Tiered Commercial Bill
+Description: Calculates a commercial water bill using progressive consumption slabs, conservation rebate, and high-usage levy.
+
+Input:
+Usage: 65 kL
+Output:
+Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
